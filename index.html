@@ -54,7 +54,6 @@
   </script>
 
   <style>
-    /* Textura orgánica sutil en todo el fondo */
     body {
       background-color: #F5EFE2;
       color: #162B1C;
@@ -63,7 +62,6 @@
       overflow-x: hidden;
     }
 
-    /* Animación de rotación lenta para el Kultrún solar */
     @keyframes spinSlow {
       from { transform: rotate(0deg); }
       to { transform: rotate(360deg); }
@@ -72,7 +70,6 @@
       animation: spinSlow 48s linear infinite;
     }
 
-    /* Flotación suave para elementos rituales */
     @keyframes floatSoft {
       0%, 100% { transform: translateY(0px); }
       50% { transform: translateY(-8px); }
@@ -81,7 +78,6 @@
       animation: floatSoft 6s ease-in-out infinite;
     }
 
-    /* Aparición progresiva al hacer scroll */
     .reveal {
       opacity: 0;
       transform: translateY(26px);
@@ -92,7 +88,6 @@
       transform: translateY(0);
     }
 
-    /* Patrón geométrico Mapuche (Guñelve / Lukutuwe) en bordes */
     .mapuche-divider {
       height: 14px;
       background-image: repeating-linear-gradient(
@@ -109,7 +104,6 @@
       opacity: 0.88;
     }
 
-    /* Glassmorphism cálido */
     .warm-glass {
       background: rgba(251, 249, 244, 0.85);
       backdrop-filter: blur(12px);
@@ -124,10 +118,8 @@
   <header class="fixed top-0 inset-x-0 z-50 warm-glass shadow-sm transition-all duration-300">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
       
-      <!-- Logo / Identidad -->
       <a href="#inicio" class="flex items-center gap-3 group">
         <div class="w-11 h-11 rounded-full bg-forest-800 flex items-center justify-center text-ochre-400 shadow-md group-hover:scale-105 transition-transform">
-          <!-- Mini Kultrún SVG -->
           <svg class="w-7 h-7 animate-spin-slow" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4">
             <circle cx="50" cy="50" r="42" />
             <line x1="50" y1="8" x2="50" y2="92" />
@@ -142,19 +134,18 @@
         </div>
       </a>
 
-      <!-- Enlaces Desktop -->
-      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-forest-800">
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-forest-800">
         <a href="#proximo-evento" class="hover:text-ochre-600 transition-colors flex items-center gap-1.5">
           <span class="w-2 h-2 rounded-full bg-terracotta-500 animate-ping"></span>
           <span data-i18n="nav_next">Prochain Rituel</span>
         </a>
+        <a href="#qui-sommes-nous" class="hover:text-ochre-600 transition-colors" data-i18n="nav_who">Qui sommes-nous</a>
         <a href="#esencia" class="hover:text-ochre-600 transition-colors" data-i18n="nav_essence">Le Rewe & Vision</a>
         <a href="#ciclo" class="hover:text-ochre-600 transition-colors" data-i18n="nav_cycle">Cycle Saisonnier</a>
         <a href="#instagram" class="hover:text-ochre-600 transition-colors" data-i18n="nav_gallery">Communauté & IG</a>
         <a href="#contacto" class="hover:text-ochre-600 transition-colors" data-i18n="nav_contact">Contact & Questions</a>
       </nav>
 
-      <!-- Selector de 4 Idiomas: FR / ES / EN / MAP -->
       <div class="flex items-center bg-sand-200/80 p-1 rounded-full border border-ochre-500/30 shadow-inner" role="group" aria-label="Language switcher">
         <button onclick="setLanguage('fr')" id="btn-fr" class="lang-btn px-2.5 py-1 rounded-full text-xs font-bold transition-all bg-forest-800 text-sand-50 shadow">FR</button>
         <button onclick="setLanguage('es')" id="btn-es" class="lang-btn px-2.5 py-1 rounded-full text-xs font-bold transition-all text-forest-800 hover:bg-sand-100">ES</button>
@@ -166,14 +157,12 @@
 
   <!-- HERO SECTION -->
   <section id="inicio" class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden">
-    <!-- Círculo decorativo de fondo -->
     <div class="absolute -top-24 -right-24 w-[520px] h-[520px] rounded-full bg-ochre-400/15 blur-3xl pointer-events-none"></div>
     <div class="absolute top-40 -left-32 w-[420px] h-[420px] rounded-full bg-forest-700/10 blur-3xl pointer-events-none"></div>
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
       <div class="grid lg:grid-cols-12 gap-12 items-center">
         
-        <!-- Texto Principal -->
         <div class="lg:col-span-7 space-y-6">
           <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest-800 text-sand-50 text-xs sm:text-sm font-semibold tracking-wide shadow-sm">
             <span>🎋🌳☀️</span>
@@ -192,7 +181,6 @@
             Un lieu sacré de rencontre, de mémoire ancestrale et d'interculturalité au cœur du village d'Hauterives. Nous honorons les cycles de la Terre (Ñuke Mapu) à travers des cérémonies, la transmission de savoirs et le partage communautaire.
           </p>
 
-          <!-- Pilares rápidos -->
           <div class="grid sm:grid-cols-3 gap-3 pt-2">
             <div class="bg-sand-50 border border-ochre-500/25 rounded-2xl p-3.5 shadow-sm flex items-center gap-3">
               <span class="text-2xl">♻️</span>
@@ -208,38 +196,26 @@
             </div>
           </div>
 
-          <!-- Botones de acción -->
           <div class="flex flex-wrap items-center gap-4 pt-4">
             <a href="#proximo-evento" class="px-7 py-4 rounded-full bg-forest-800 hover:bg-forest-900 text-sand-50 font-bold text-sm sm:text-base shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 flex items-center gap-2">
               <span data-i18n="hero_cta_primary">Découvrir le prochain rituel</span>
               <span>→</span>
             </a>
-            <a href="#contacto" class="px-7 py-4 rounded-full bg-sand-50 hover:bg-sand-200 text-forest-900 border-2 border-forest-800 font-bold text-sm sm:text-base transition-all" data-i18n="hero_cta_secondary">
-              Nous contacter / S'inscrire
+            <a href="#qui-sommes-nous" class="px-7 py-4 rounded-full bg-sand-50 hover:bg-sand-200 text-forest-900 border-2 border-forest-800 font-bold text-sm sm:text-base transition-all" data-i18n="hero_cta_secondary">
+              Qui sommes-nous
             </a>
           </div>
         </div>
 
-        <!-- Ilustración SVG Interactiva: El Kultrún Cósmico y el Rewe -->
         <div class="lg:col-span-5 flex justify-center">
           <div class="relative w-80 h-80 sm:w-96 sm:h-96 flex items-center justify-center animate-float">
-            <!-- Aura dorada -->
             <div class="absolute inset-4 rounded-full bg-gradient-to-tr from-ochre-500/30 via-sand-100 to-forest-700/25 blur-xl"></div>
-            
-            <!-- Kultrún SVG detallado -->
             <svg viewBox="0 0 400 400" class="w-full h-full drop-shadow-2xl relative z-10">
-              <!-- Borde exterior de madera -->
               <circle cx="200" cy="200" r="185" fill="#946116" stroke="#162B1C" stroke-width="6"/>
               <circle cx="200" cy="200" r="170" fill="#FBF9F4" stroke="#213E29" stroke-width="4"/>
-              
-              <!-- Grupo giratorio con simbología Meli Witran Mapu (Los 4 puntos cardinales) -->
               <g class="animate-spin-slow" style="transform-origin: 200px 200px;">
-                <!-- Cruz cósmica (Meli Witran Mapu) -->
                 <path d="M200 30 L200 370 M30 200 L370 200" stroke="#A64332" stroke-width="5" stroke-linecap="round"/>
-                <!-- Terminaciones en patas de choike / ramificaciones -->
                 <path d="M185 45 L200 30 L215 45 M185 355 L200 370 L215 355 M45 185 L30 200 L45 215 M355 185 L370 200 L355 215" fill="none" stroke="#A64332" stroke-width="4" stroke-linecap="round"/>
-                
-                <!-- Cuadrante Norte: Sol (Antü) -->
                 <circle cx="125" cy="125" r="22" fill="#D99B38"/>
                 <g stroke="#B87D24" stroke-width="3" stroke-linecap="round">
                   <line x1="125" y1="92" x2="125" y2="98"/><line x1="125" y1="152" x2="125" y2="158"/>
@@ -247,18 +223,10 @@
                   <line x1="102" y1="102" x2="106" y2="106"/><line x1="144" y1="144" x2="148" y2="148"/>
                   <line x1="148" y1="102" x2="144" y2="106"/><line x1="106" y1="144" x2="102" y2="148"/>
                 </g>
-
-                <!-- Cuadrante Este: Luna (Küyen) -->
                 <path d="M275 103 A22 22 0 1 0 292 142 A17 17 0 1 1 275 103 Z" fill="#213E29"/>
-
-                <!-- Cuadrante Sur: Estrella del Amanecer (Wüñelfe) -->
                 <polygon points="125,252 132,272 152,272 136,284 142,304 125,292 108,304 114,284 98,272 118,272" fill="#2E5238"/>
-
-                <!-- Cuadrante Oeste: Espiral del tiempo / Movimiento universal -->
                 <path d="M275 278 C275 268, 290 268, 290 278 C290 292, 265 292, 265 275 C265 256, 302 256, 302 280" fill="none" stroke="#A64332" stroke-width="4" stroke-linecap="round"/>
               </g>
-
-              <!-- Centro fijo: El Rewe (Axis Mundi) -->
               <circle cx="200" cy="200" r="26" fill="#213E29" stroke="#D99B38" stroke-width="4"/>
               <circle cx="200" cy="200" r="8" fill="#FBF9F4"/>
             </svg>
@@ -272,9 +240,8 @@
   <!-- SEPARADOR GEOMÉTRICO MAPUCHE -->
   <div class="mapuche-divider" aria-hidden="true"></div>
 
-  <!-- SECCIÓN DESTACADA: PRÓXIMO EVENTO ACTUALIZABLE (SOLSTICIO DE INVIERNO - LUNES 21 DICIEMBRE 2026) -->
+  <!-- SECCIÓN DESTACADA: PRÓXIMO EVENTO (SOLSTICIO DE INVIERNO - LUNES 21 DICIEMBRE 2026) + ESPACIO PARA IMAGEN -->
   <section id="proximo-evento" class="py-20 bg-forest-900 text-sand-50 relative overflow-hidden">
-    <!-- Detalle de estrellas invernales -->
     <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#FBF9F4 1.5px, transparent 1.5px); background-size: 40px 40px;"></div>
 
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 reveal">
@@ -288,7 +255,6 @@
           </h2>
         </div>
 
-        <!-- Cuenta regresiva dinámica al 21 de diciembre de 2026 -->
         <div id="countdown-box" class="bg-forest-800/90 border border-ochre-400/40 rounded-2xl px-5 py-3 flex items-center gap-4 shadow-lg">
           <div class="text-center">
             <span id="cd-days" class="block font-serif text-2xl sm:text-3xl font-bold text-ochre-400">--</span>
@@ -307,10 +273,35 @@
         </div>
       </div>
 
-      <!-- Tarjeta Principal del Evento (Editable fácilmente desde el bloque CONFIG_EVENTO en JS) -->
+      <!-- Espacio reservado para la imagen / afiche del 21 de diciembre -->
+      <div class="mb-8 bg-sand-50 text-forest-900 rounded-3xl p-5 sm:p-7 border-2 border-ochre-400/70 shadow-xl grid md:grid-cols-12 gap-6 items-center">
+        <div class="md:col-span-5 flex justify-center">
+          <!-- REEMPLAZA ESTE src CON LA RUTA O NOMBRE DE TU IMAGEN DEL 21 DE DICIEMBRE -->
+          <img
+            src="solstice-21-decembre.jpg"
+            alt="Solstice d'hiver 2026 - Célébration familiale - Rituel Mapuche - Lundi 21 Décembre à Hauterives (26390)"
+            class="w-full max-w-sm rounded-2xl shadow-lg border border-ochre-500/30 object-cover bg-sand-200 min-h-[240px]"
+          />
+        </div>
+        <div class="md:col-span-7 space-y-3">
+          <span class="inline-block px-3 py-1 rounded-full bg-forest-800 text-sand-50 text-xs font-bold uppercase tracking-wider" data-i18n="poster_badge">
+            🗓️ Lundi 21 Décembre 2026 • Hauterives (26390)
+          </span>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-forest-900" data-i18n="poster_title">
+            Solstice d'hiver 2026 — Célébration familiale &amp; Rituel Mapuche
+          </h3>
+          <p class="text-sm sm:text-base text-forest-800/90 leading-relaxed" data-i18n="poster_desc">
+            10h30 : Cérémonie, repas partagé et balade à Hauterives (26390). Les instruments sont les bienvenus pour célébrer ensemble ce passage ! Prévoir tenue chaude + repas.
+          </p>
+          <p class="text-xs sm:text-sm font-semibold text-ochre-600" data-i18n="poster_contact">
+            Contact : Andrés 06 09 10 46 71 • Mail : rewe.hauterives@gmail.com
+          </p>
+        </div>
+      </div>
+
+      <!-- Tarjeta Principal del Evento -->
       <div class="bg-sand-50 text-forest-900 rounded-3xl overflow-hidden shadow-2xl border-2 border-ochre-400 grid lg:grid-cols-12">
         
-        <!-- Columna Visual / Fecha -->
         <div class="lg:col-span-5 bg-gradient-to-br from-forest-800 via-forest-700 to-skywinter-500 p-8 sm:p-10 text-sand-50 flex flex-col justify-between relative">
           <div>
             <span class="inline-block px-3 py-1 rounded-md bg-sand-50/20 backdrop-blur-sm text-xs font-bold uppercase tracking-wider mb-4" data-i18n="next_tag">
@@ -332,7 +323,6 @@
           </div>
         </div>
 
-        <!-- Columna Programa y Reserva -->
         <div class="lg:col-span-7 p-8 sm:p-10 flex flex-col justify-between space-y-6">
           <div>
             <h3 class="font-serif text-2xl sm:text-3xl font-bold text-forest-900 mb-3" data-i18n="next_prog_title">
@@ -383,6 +373,102 @@
     </div>
   </section>
 
+  <!-- SECCIÓN: QUI SOMMES-NOUS (REWE DE HAUTERIVES) + VIDEO ALEATORIO YOUTUBE -->
+  <section id="qui-sommes-nous" class="py-20 lg:py-28 bg-sand-50 border-y border-ochre-500/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-ochre-600" data-i18n="who_kicker">Histoire, Racines &amp; Piwke</span>
+        <h2 class="font-serif text-4xl sm:text-5xl font-bold text-forest-900 mt-2 mb-4" data-i18n="who_title">
+          Qui sommes-nous — Rewe de Hauterives
+        </h2>
+        <p class="text-forest-800/90 text-base sm:text-lg leading-relaxed" data-i18n="who_intro">
+          En 2024, nous avons inauguré le centre cérémoniel (rewe). Un espace en nature, de Lien au Vivant &amp; Bien vivre ensemble, pour renouer au rituel et partage ancestral.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-7 bg-sand-100/90 rounded-3xl p-7 sm:p-10 border border-ochre-500/30 shadow-md space-y-5 text-forest-900 text-sm sm:text-base leading-relaxed">
+          <p data-i18n="who_p1">
+            Ce projet est né de notre union franco-mapuche, de notre fils et tant de liens sur le chemin... L'espace est né avec la célébration du baptême (présentation à la communauté) de Tahiel en 2023, puis la visite et l'instauration du lieu par le loko de la communauté Nag Mapu et ses accompagnants venus en France en février 2024. Depuis cette date, tous les changements de cycle sont célébrés jusqu'à aujourd'hui, ainsi que des célébrations liées aux visions ancestrales de ce territoire et d'autres lieux du monde : un espace d'interculturalité où vit la culture mapuche et ouvert à toute manifestation alignée avec la conservation de la Terre Mère.
+          </p>
+          <p data-i18n="who_p2">
+            Elle est aujourd'hui le fruit de semences pour demain et se nourrit de chacun·e de nous, de vous, des liens recréés en ces terres, depuis la Drôme des collines et par delà, reliant ainsi de multiples territoires porteurs d'histoires croisées, et teinté de l'esprit de communauté.
+          </p>
+
+          <div class="bg-sand-50 rounded-2xl p-5 border border-ochre-500/20 space-y-2">
+            <p class="font-bold text-forest-900" data-i18n="who_cycles_title">☀️ Au fil de l'année, différentes célébrations nous rassemblent :</p>
+            <ul class="list-disc pl-5 space-y-1 text-forest-800">
+              <li data-i18n="who_cycle_1">Équinoxe de printemps (mars)</li>
+              <li data-i18n="who_cycle_2">We tripantu (week-end du solstice d'été)</li>
+              <li data-i18n="who_cycle_3">Équinoxe d'automne (septembre)</li>
+              <li data-i18n="who_cycle_4">Solstice d'hiver (décembre)</li>
+            </ul>
+          </div>
+
+          <p data-i18n="who_p3">
+            Toutes ces instances ont pour intention commune de rassembler, honorer les cycles du vivant et tisser des liens. Il s'agit d'un espace interculturel où tous les âges sont les bienvenus, toutes les croyances ont leur place également et cet espace se veut circulaire, c'est-à-dire nourri par une dynamique participative et communautaire, où chacun·e vient apporter ce qu'il est.
+          </p>
+
+          <div class="bg-sand-50 rounded-2xl p-5 border border-ochre-500/20 space-y-3">
+            <p class="font-bold text-forest-900" data-i18n="who_trans_title">Nous proposons aussi des temps de transmission pour approfondir :</p>
+            <p class="text-forest-800" data-i18n="who_trans_1">
+              🌀 Ateliers de Cosmovision mapuche : depuis sa mythologie à son organisation sociale et spirituelle, l'occasion de remonter le fil du temps jusqu'aux racines et contes des origines, dont l'essence peut faire écho à d'autres traditions.
+            </p>
+            <p class="font-bold text-forest-900 pt-1" data-i18n="who_other_title">D'autres évènements en lien au Lieu ou Sagesses ancestrales sont possibles :</p>
+            <p class="text-forest-800" data-i18n="who_other_1">
+              🔥 Partages de savoirs, pratiques &amp; ancestralité (Ouvert à propositions / au fil de l'année) : nous souhaitons que cet espace soit nourri par une vision inter-culturelle, enrichie des sagesses de la Terre qui nous habitent et nous ont rencontrés, pour les faire dialoguer entre nous. Ensemble résonner ! Chacun·e détient un lien particulier au monde et porte en lui/elle des semences à partager.
+            </p>
+          </div>
+
+          <div class="pt-2 space-y-2">
+            <p class="font-serif italic text-xl font-bold text-ochre-600" data-i18n="who_welcome">🌹 Bienvenu·e·s soyez !</p>
+            <p class="text-forest-800" data-i18n="who_cta_info">
+              Si vous souhaitez connaître l'ensemble des évènements à venir et venir partager, vous pouvez compléter les informations suivantes ⬇️ dans la section contact ci-dessous.
+            </p>
+            <p class="font-semibold text-forest-900 pt-1" data-i18n="who_sign">
+              Avec cœur (piwke), Les gardiens du rewe (centre cérémoniel)
+            </p>
+          </div>
+        </div>
+
+        <!-- Espacio de Video Aleatorio YouTube -->
+        <div class="lg:col-span-5 bg-forest-900 text-sand-50 rounded-3xl p-6 sm:p-8 shadow-2xl border-2 border-ochre-500/40 space-y-5">
+          <div class="space-y-2">
+            <span class="inline-block px-3 py-1 rounded-full bg-ochre-500 text-forest-900 text-xs font-bold uppercase tracking-wider" data-i18n="vid_badge">
+              🎥 Mémoire &amp; Transmission • YouTube
+            </span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-sand-50" data-i18n="vid_title">
+              Parole &amp; Cosmovision Mapuche
+            </h3>
+            <p class="text-xs sm:text-sm text-sand-200 leading-relaxed" data-i18n="vid_kimche">
+              La Kimche Norma María Liempi Colipi fut celle qui m'a formé à la cosmovision mapuche au sein de la communauté Nag Mapu.
+            </p>
+          </div>
+
+          <div id="yt-video-zone" class="relative rounded-2xl overflow-hidden bg-black aspect-video border border-ochre-400/40 shadow-lg">
+            <div id="yt-player-container" class="w-full h-full"></div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+            <button type="button" id="btn-toggle-video" onclick="toggleRandomVideoPlayback()" class="px-4 py-2.5 rounded-full bg-ochre-500 hover:bg-ochre-600 text-forest-900 font-bold text-xs sm:text-sm transition-all flex items-center gap-2 shadow">
+              <span id="vid-play-icon">⏸️</span>
+              <span id="vid-play-label" data-i18n="vid_pause">Mettre en pause</span>
+            </button>
+
+            <button type="button" onclick="loadRandomYouTubeVideo(true)" class="px-4 py-2.5 rounded-full bg-forest-800 hover:bg-forest-700 text-sand-50 border border-ochre-400/30 font-bold text-xs sm:text-sm transition-all flex items-center gap-2">
+              <span>🔀</span>
+              <span data-i18n="vid_shuffle">Autre vidéo au hasard</span>
+            </button>
+          </div>
+
+          <p class="text-[11px] sm:text-xs text-sand-300/90 leading-relaxed" data-i18n="vid_hint">
+            La vidéo démarre automatiquement lorsque vous passez devant cette section (vous pouvez activer le son ou mettre en pause à tout moment).
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- SECCIÓN: NUESTRA ESENCIA Y COSMOVISIÓN -->
   <section id="esencia" class="py-20 lg:py-28">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
@@ -392,12 +478,11 @@
           Qu'est-ce que le Rewe de Hauterives ?
         </h2>
         <p class="text-forest-800/90 text-base sm:text-lg leading-relaxed" data-i18n="ess_subtitle">
-          Dans la culture Mapuche (« Gens de la Terre »), le <strong>Rewe</strong> est l'autel sacré sculpté dans un tronc d'arbre à gradins : un pont vivant reliant la Terre (Mapu) et le Cosmos (Wenu Mapu).
+          Dans la culture Mapuche (« Gens de la Terre »), le Rewe est l'autel sacré sculpté dans un tronc d'arbre à gradins : un pont vivant reliant la Terre (Mapu) et le Cosmos (Wenu Mapu).
         </p>
       </div>
 
       <div class="grid md:grid-cols-3 gap-8">
-        <!-- Card 1 -->
         <div class="bg-sand-50 rounded-3xl p-8 border border-ochre-500/25 shadow-sm hover:shadow-xl transition-all duration-300 group">
           <div class="w-14 h-14 rounded-2xl bg-forest-800 text-ochre-400 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
             🌳
@@ -408,7 +493,6 @@
           </p>
         </div>
 
-        <!-- Card 2 -->
         <div class="bg-sand-50 rounded-3xl p-8 border border-ochre-500/25 shadow-sm hover:shadow-xl transition-all duration-300 group">
           <div class="w-14 h-14 rounded-2xl bg-ochre-500 text-white flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
             🧭
@@ -419,7 +503,6 @@
           </p>
         </div>
 
-        <!-- Card 3 -->
         <div class="bg-sand-50 rounded-3xl p-8 border border-ochre-500/25 shadow-sm hover:shadow-xl transition-all duration-300 group">
           <div class="w-14 h-14 rounded-2xl bg-terracotta-500 text-white flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
             🔥
@@ -433,7 +516,7 @@
     </div>
   </section>
 
-  <!-- SECCIÓN: CICLO ANUAL ESTACIONAL (EVENTOS RECURRENTES) -->
+  <!-- SECCIÓN: CICLO ANUAL ESTACIONAL -->
   <section id="ciclo" class="py-20 bg-sand-200/60 border-y border-ochre-500/20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
       <div class="text-center max-w-3xl mx-auto mb-14">
@@ -447,8 +530,6 @@
       </div>
 
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        
-        <!-- Evento Recurrente 1: We Tripantu -->
         <div class="bg-sand-50 rounded-3xl p-7 border-t-4 border-ochre-500 shadow-md flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-4">
@@ -465,7 +546,6 @@
           </div>
         </div>
 
-        <!-- Evento Recurrente 2: Equinoccio de Primavera -->
         <div class="bg-sand-50 rounded-3xl p-7 border-t-4 border-forest-700 shadow-md flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-4">
@@ -482,7 +562,6 @@
           </div>
         </div>
 
-        <!-- Evento Recurrente 3: Equinoccio de Otoño -->
         <div class="bg-sand-50 rounded-3xl p-7 border-t-4 border-terracotta-500 shadow-md flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-4">
@@ -499,7 +578,6 @@
           </div>
         </div>
 
-        <!-- Evento Recurrente 4: Talleres de Cosmovisión -->
         <div class="bg-sand-50 rounded-3xl p-7 border-t-4 border-forest-900 shadow-md flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-4">
@@ -516,7 +594,6 @@
           </div>
         </div>
 
-        <!-- Evento Recurrente 5: Actividades Comunitarias -->
         <div class="bg-sand-50 rounded-3xl p-7 border-t-4 border-ochre-600 shadow-md flex flex-col justify-between md:col-span-2 lg:col-span-2">
           <div>
             <div class="flex items-center justify-between mb-4">
@@ -525,7 +602,7 @@
             </div>
             <h3 class="font-serif text-2xl font-bold text-forest-900 mb-2" data-i18n="ev5_title">Activités Communautaires & Chantiers Participatifs</h3>
             <p class="text-sm text-forest-800/85 leading-relaxed" data-i18n="ev5_desc">
-              « Faisons ensemble, par les mains et en lien » : construction et entretien de la hutte végétale (Ruka), préparation du feu de bois, cuisson de pains indiens (Sopaipillas / Tortillas al rescoldo) et moments conviviaux ouverts aux familles.
+              « Faisons ensemble, par les mains et en lien » : construction et entretien de la hutte végétale (Ruka), préparation du feu de bois, cuisson de pains indiens et moments conviviaux ouverts aux familles.
             </p>
           </div>
           <div class="mt-6 pt-4 border-t border-sand-200 flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-forest-700">
@@ -533,12 +610,11 @@
             <a href="#contacto" class="text-ochre-600 hover:underline font-bold" data-i18n="ev5_link">Rejoindre le groupe d'info →</a>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- SECCIÓN: CONEXIÓN EN VIVO CON INSTAGRAM (@rewe.hauterives) -->
+  <!-- SECCIÓN: INSTAGRAM -->
   <section id="instagram" class="py-20 lg:py-28">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
@@ -553,23 +629,12 @@
         </div>
 
         <a href="https://www.instagram.com/rewe.hauterives/" target="_blank" rel="noopener" class="inline-flex items-center gap-3 px-6 py-3.5 rounded-full bg-gradient-to-r from-forest-800 to-ochre-600 text-white font-bold text-sm shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 shrink-0">
-          <!-- Icono Instagram SVG -->
-          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
           <span>@rewe.hauterives</span>
         </a>
       </div>
 
-      <!-- Contenedor de Feed Instagram: Preparado para Embed oficial (Behold / SnapWidget) o Vista Previa Interactiva -->
       <div class="bg-sand-50 rounded-3xl p-6 sm:p-10 border border-ochre-500/30 shadow-lg">
-        
-        <!-- 
-          NOTA PARA ACTUALIZACIÓN AUTOMÁTICA DESDE INSTAGRAM:
-          Instagram bloquea la carga directa de perfiles por seguridad (CORS) si no se usa un widget puente gratuito como Behold.so o SnapWidget.
-          Si creas una cuenta gratuita en https://behold.so y conectas @rewe.hauterives, solo pega aquí tu etiqueta <behold-widget feed-id="TU_ID"></behold-widget> y reemplazará estas tarjetas automáticamente con cada nueva foto o Reel que subas.
-        -->
         <div id="instagram-feed-container" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          
-          <!-- Post Card 1 -->
           <a href="https://www.instagram.com/rewe.hauterives/" target="_blank" rel="noopener" class="group relative rounded-2xl overflow-hidden bg-forest-900 aspect-square shadow-md flex flex-col justify-between p-6 text-sand-50 border border-ochre-500/20">
             <div class="absolute inset-0 bg-gradient-to-br from-forest-800 via-forest-700 to-skywinter-500 opacity-90 group-hover:scale-105 transition-transform duration-500"></div>
             <div class="relative z-10 flex justify-between items-center">
@@ -582,7 +647,6 @@
             </div>
           </a>
 
-          <!-- Post Card 2 -->
           <a href="https://www.instagram.com/rewe.hauterives/" target="_blank" rel="noopener" class="group relative rounded-2xl overflow-hidden bg-forest-900 aspect-square shadow-md flex flex-col justify-between p-6 text-sand-50 border border-ochre-500/20">
             <div class="absolute inset-0 bg-gradient-to-br from-ochre-600 via-ochre-500 to-forest-800 opacity-90 group-hover:scale-105 transition-transform duration-500"></div>
             <div class="relative z-10 flex justify-between items-center">
@@ -595,7 +659,6 @@
             </div>
           </a>
 
-          <!-- Post Card 3 -->
           <a href="https://www.instagram.com/rewe.hauterives/" target="_blank" rel="noopener" class="group relative rounded-2xl overflow-hidden bg-forest-900 aspect-square shadow-md flex flex-col justify-between p-6 text-sand-50 border border-ochre-500/20">
             <div class="absolute inset-0 bg-gradient-to-br from-terracotta-600 via-terracotta-500 to-ochre-500 opacity-90 group-hover:scale-105 transition-transform duration-500"></div>
             <div class="relative z-10 flex justify-between items-center">
@@ -608,7 +671,6 @@
             </div>
           </a>
 
-          <!-- Post Card 4 -->
           <a href="https://www.instagram.com/rewe.hauterives/" target="_blank" rel="noopener" class="group relative rounded-2xl overflow-hidden bg-forest-900 aspect-square shadow-md flex flex-col justify-between p-6 text-sand-50 border border-ochre-500/20">
             <div class="absolute inset-0 bg-gradient-to-br from-forest-900 via-forest-800 to-ochre-600 opacity-90 group-hover:scale-105 transition-transform duration-500"></div>
             <div class="relative z-10 flex justify-between items-center">
@@ -620,7 +682,6 @@
               <p class="text-xs text-sand-100 line-clamp-2">Rencontres en français et en espagnol autour de l'histoire et de la spiritualité Mapuche.</p>
             </div>
           </a>
-
         </div>
 
         <div class="mt-8 text-center">
@@ -637,7 +698,6 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
       <div class="grid lg:grid-cols-12 gap-12">
         
-        <!-- Columna Izquierda: Contacto Directo (WhatsApp, Mail, Ubicación) + FAQ -->
         <div class="lg:col-span-6 space-y-8">
           <div>
             <span class="text-xs font-bold uppercase tracking-widest text-ochre-400" data-i18n="cnt_kicker">Lien Direct & Accueil</span>
@@ -649,7 +709,6 @@
             </p>
           </div>
 
-          <!-- Botones Directos WhatsApp Andrés & Anaëlle -->
           <div class="grid sm:grid-cols-2 gap-4">
             <a href="https://wa.me/33609104671" target="_blank" rel="noopener" class="p-4 rounded-2xl bg-forest-800 hover:bg-forest-700 border border-ochre-400/30 transition-all flex items-center gap-3.5 group">
               <div class="w-11 h-11 rounded-full bg-green-600 text-white flex items-center justify-center text-xl shrink-0 group-hover:scale-110 transition-transform">
@@ -672,7 +731,6 @@
             </a>
           </div>
 
-          <!-- Correo & Dirección -->
           <div class="p-5 rounded-2xl bg-forest-800/60 border border-sand-50/15 space-y-3 text-sm">
             <div class="flex items-center gap-3">
               <span class="text-lg">✉️</span>
@@ -684,7 +742,6 @@
             </div>
           </div>
 
-          <!-- Preguntas Frecuentes (Acordeón interactivo) -->
           <div class="space-y-3 pt-2">
             <h3 class="font-serif text-2xl font-bold text-ochre-400" data-i18n="faq_title">Questions fréquentes</h3>
             
@@ -720,7 +777,6 @@
           </div>
         </div>
 
-        <!-- Columna Derecha: Formulario que abre correo electrónico o WhatsApp -->
         <div class="lg:col-span-6">
           <div class="bg-sand-50 text-forest-900 rounded-3xl p-8 sm:p-10 shadow-2xl border-2 border-ochre-500/40">
             <h3 class="font-serif text-3xl font-bold text-forest-900 mb-2" data-i18n="form_title">
@@ -763,7 +819,6 @@
               </div>
             </form>
 
-            <!-- Mapa de ubicación Hauterives -->
             <div class="mt-8 pt-6 border-t border-sand-200">
               <div class="rounded-2xl overflow-hidden border border-ochre-500/30 h-44 relative">
                 <iframe 
@@ -796,15 +851,12 @@
     </div>
   </footer>
 
-  <!-- JAVASCRIPT: TRADUCCIONES (FR / ES / EN / MAP), CUENTA REGRESIVA Y FORMULARIO -->
   <script>
-    // =========================================================================
-    // 1. DICCIONARIO MULTILINGÜE (FRANCÉS / ESPAÑOL / INGLÉS / MAPUDUNGUN)
-    // =========================================================================
     const translations = {
       fr: {
         nav_subtitle: "Espace Interculturel Mapuche",
         nav_next: "Prochain Rituel",
+        nav_who: "Qui sommes-nous",
         nav_essence: "Le Rewe & Vision",
         nav_cycle: "Cycle Saisonnier",
         nav_gallery: "Communauté & IG",
@@ -816,12 +868,16 @@
         pillar_2: "Transmission de savoirs",
         pillar_3: "Événements communautaires",
         hero_cta_primary: "Découvrir le prochain rituel",
-        hero_cta_secondary: "Nous contacter / S'inscrire",
+        hero_cta_secondary: "Qui sommes-nous",
         next_badge: "✨ Prochain Rendez-vous • Événement à venir",
         next_title: "Solstice d'Hiver 2026 — Rituel Mapuche",
         cd_days: "Jours",
         cd_hours: "Heures",
         cd_mins: "Min",
+        poster_badge: "🗓️ Lundi 21 Décembre 2026 • Hauterives (26390)",
+        poster_title: "Solstice d'hiver 2026 — Célébration familiale & Rituel Mapuche",
+        poster_desc: "10h30 : Cérémonie, repas partagé et balade à Hauterives (26390). Les instruments sont les bienvenus pour célébrer ensemble ce passage ! Prévoir tenue chaude + repas.",
+        poster_contact: "Contact : Andrés 06 09 10 46 71 • Mail : rewe.hauterives@gmail.com",
         next_tag: "Célébration Familiale & Ouverte",
         next_day_name: "Lundi",
         next_month_year: "Décembre 2026",
@@ -837,6 +893,31 @@
         prog_3_desc: "Marche contemplative dans les bois d'Hauterives et partages musicaux spontanés.",
         next_entry: "🌿 Participation libre • Ouvert à toutes et tous",
         next_rsvp: "Annoncer ma venue (WhatsApp)",
+        who_kicker: "Histoire, Racines & Piwke",
+        who_title: "Qui sommes-nous — Rewe de Hauterives",
+        who_intro: "En 2024, nous avons inauguré le centre cérémoniel (rewe). Un espace en nature, de Lien au Vivant & Bien vivre ensemble, pour renouer au rituel et partage ancestral.",
+        who_p1: "Ce projet est né de notre union franco-mapuche, de notre fils et tant de liens sur le chemin... L'espace est né avec la célébration du baptême (présentation à la communauté) de Tahiel en 2023, puis la visite et l'instauration du lieu par le loko de la communauté Nag Mapu et ses accompagnants venus en France en février 2024. Depuis cette date, tous les changements de cycle sont célébrés jusqu'à aujourd'hui, ainsi que des célébrations liées aux visions ancestrales de ce territoire et d'autres lieux du monde : un espace d'interculturalité où vit la culture mapuche et ouvert à toute manifestation alignée avec la conservation de la Terre Mère.",
+        who_p2: "Elle est aujourd'hui le fruit de semences pour demain et se nourrit de chacun·e de nous, de vous, des liens recréés en ces terres, depuis la Drôme des collines et par delà, reliant ainsi de multiples territoires porteurs d'histoires croisées, et teinté de l'esprit de communauté.",
+        who_cycles_title: "☀️ Au fil de l'année, différentes célébrations nous rassemblent :",
+        who_cycle_1: "Équinoxe de printemps (mars)",
+        who_cycle_2: "We tripantu (week-end du solstice d'été)",
+        who_cycle_3: "Équinoxe d'automne (septembre)",
+        who_cycle_4: "Solstice d'hiver (décembre)",
+        who_p3: "Toutes ces instances ont pour intention commune de rassembler, honorer les cycles du vivant et tisser des liens. Il s'agit d'un espace interculturel où tous les âges sont les bienvenus, toutes les croyances ont leur place également et cet espace se veut circulaire, c'est à dire nourri par une dynamique participative et communautaire, où chacun·e vient apporter ce qu'il est.",
+        who_trans_title: "Nous proposons aussi des temps de transmission pour approfondir :",
+        who_trans_1: "🌀 Ateliers de Cosmovision mapuche : depuis sa mythologie à son organisation sociale et spirituelle, l'occasion de remonter le fil du temps jusqu'aux racines et contes des origines, dont l'essence peut faire écho à d'autres traditions.",
+        who_other_title: "D'autres évènements en lien au Lieu ou Sagesses ancestrales sont possibles :",
+        who_other_1: "🔥 Partages de savoirs, pratiques & ancestralité (Ouvert à propositions / au fil de l'année) : nous souhaitons que cet espace soit nourri par une vision inter-culturelle, enrichie des sagesses de la Terre qui nous habitent et nous ont rencontrés, pour les faire dialoguer entre nous. Ensemble résonner ! Chacun·e détient un lien particulier au monde et porte en lui/elle des semences à partager.",
+        who_welcome: "🌹 Bienvenu·e·s soyez !",
+        who_cta_info: "Si vous souhaitez connaître l'ensemble des évènements à venir et venir partager, vous pouvez compléter les informations suivantes ⬇️ dans la section contact ci-dessous.",
+        who_sign: "Avec cœur (piwke), Les gardiens du rewe (centre cérémoniel)",
+        vid_badge: "🎥 Mémoire & Transmission • YouTube",
+        vid_title: "Parole & Cosmovision Mapuche",
+        vid_kimche: "La Kimche Norma María Liempi Colipi fut celle qui m'a formé à la cosmovision mapuche au sein de la communauté Nag Mapu.",
+        vid_pause: "Mettre en pause",
+        vid_play: "Lire la vidéo",
+        vid_shuffle: "Autre vidéo au hasard",
+        vid_hint: "La vidéo démarre automatiquement lorsque vous passez devant cette section (vous pouvez activer le son ou mettre en pause à tout moment).",
         ess_kicker: "Identité & Ancrage",
         ess_title: "Qu'est-ce que le Rewe de Hauterives ?",
         ess_subtitle: "Dans la culture Mapuche (« Gens de la Terre »), le Rewe est l'autel sacré sculpté dans un tronc d'arbre à gradins : un pont vivant reliant la Terre (Mapu) et le Cosmos (Wenu Mapu).",
@@ -901,6 +982,7 @@
       es: {
         nav_subtitle: "Espacio Intercultural Mapuche",
         nav_next: "Próximo Ritual",
+        nav_who: "Quiénes somos",
         nav_essence: "El Rewe y Visión",
         nav_cycle: "Ciclo Estacional",
         nav_gallery: "Comunidad e IG",
@@ -912,12 +994,16 @@
         pillar_2: "Transmisión de saberes",
         pillar_3: "Eventos comunitarios",
         hero_cta_primary: "Descubrir el próximo ritual",
-        hero_cta_secondary: "Contactar / Inscribirse",
+        hero_cta_secondary: "Quiénes somos",
         next_badge: "✨ Próximo Encuentro • Evento cercano",
         next_title: "Solsticio de Invierno 2026 — Ritual Mapuche",
         cd_days: "Días",
         cd_hours: "Horas",
         cd_mins: "Min",
+        poster_badge: "🗓️ Lunes 21 de Diciembre 2026 • Hauterives (26390)",
+        poster_title: "Solsticio de invierno 2026 — Celebración familiar y Ritual Mapuche",
+        poster_desc: "10h30: Ceremonia, comida compartida y caminata en Hauterives (26390). ¡Los instrumentos son bienvenidos para celebrar juntos este paso! Traer ropa abrigada + comida.",
+        poster_contact: "Contacto: Andrés 06 09 10 46 71 • Correo: rewe.hauterives@gmail.com",
         next_tag: "Celebración Familiar y Abierta",
         next_day_name: "Lunes",
         next_month_year: "Diciembre 2026",
@@ -933,6 +1019,31 @@
         prog_3_desc: "Paseo contemplativo por los bosques de Hauterives y encuentros musicales espontáneos.",
         next_entry: "🌿 Aporte voluntario • Abierto a todas y todos",
         next_rsvp: "Confirmar asistencia (WhatsApp)",
+        who_kicker: "Historia, Raíces y Piwke",
+        who_title: "Quiénes somos — Rewe de Hauterives",
+        who_intro: "En 2024 inauguramos el centro ceremonial (rewe). Un espacio en la naturaleza, de Vínculo con lo Vivo y Buen Vivir juntos, para reconectar con el ritual y el compartir ancestral.",
+        who_p1: "Este proyecto nació de nuestra unión franco-mapuche, de nuestro hijo y de tantos lazos en el camino... El espacio nació con la celebración del bautismo (presentación a la comunidad) de Tahiel en 2023, luego la visita e instauración del lugar por el loko de la comunidad Nag Mapu y sus acompañantes, quienes visitaron Francia en febrero de 2024. Desde esa fecha se celebran todos los cambios de ciclo hasta hoy, además de celebraciones vinculadas a visiones ancestrales de este territorio y de otros lugares del mundo: un espacio de interculturalidad donde vive la cultura mapuche y abierto a toda manifestación alineada con la conservación de la Madre Tierra.",
+        who_p2: "Hoy es el fruto de semillas para mañana y se nutre de cada uno y cada una de nosotros, de ustedes, de los lazos recreados en estas tierras, desde la Drôme des collines y más allá, uniendo múltiples territorios portadores de historias cruzadas y teñidos del espíritu de comunidad.",
+        who_cycles_title: "☀️ A lo largo del año, distintas celebraciones nos reúnen:",
+        who_cycle_1: "Equinoccio de primavera (marzo)",
+        who_cycle_2: "We tripantu (fin de semana del solsticio de verano)",
+        who_cycle_3: "Equinoccio de otoño (septiembre)",
+        who_cycle_4: "Solsticio de invierno (diciembre)",
+        who_p3: "Todas estas instancias tienen la intención común de reunir, honrar los ciclos de lo vivo y tejer vínculos. Es un espacio intercultural donde todas las edades son bienvenidas, todas las creencias tienen su lugar también y este espacio se quiere circular, es decir, nutrido por una dinámica participativa y comunitaria, donde cada persona viene a aportar lo que es.",
+        who_trans_title: "También proponemos espacios de transmisión para profundizar:",
+        who_trans_1: "🌀 Talleres de Cosmovisión mapuche: desde su mitología hasta su organización social y espiritual, una ocasión para remontar el hilo del tiempo hasta las raíces y relatos de los orígenes, cuya esencia puede resonar con otras tradiciones.",
+        who_other_title: "Otros eventos vinculados al Lugar o a Sabidurías ancestrales son posibles:",
+        who_other_1: "🔥 Compartir de saberes, prácticas y ancestralidad (Abierto a propuestas / a lo largo del año): deseamos que este espacio se nutra de una visión intercultural, enriquecida por las sabidurías de la Tierra que nos habitan y nos han encontrado, para hacerlas dialogar entre nosotros. ¡Resonar juntos! Cada persona posee un vínculo particular con el mundo y lleva en sí semillas para compartir.",
+        who_welcome: "🌹 ¡Bienvenidos y bienvenidas sean!",
+        who_cta_info: "Si deseas conocer todos los próximos eventos y venir a compartir, puedes completar la información siguiente ⬇️ en la sección de contacto más abajo.",
+        who_sign: "Con corazón (piwke), Los guardianes del rewe (centro ceremonial)",
+        vid_badge: "🎥 Memoria y Transmisión • YouTube",
+        vid_title: "Palabra y Cosmovisión Mapuche",
+        vid_kimche: "La Kimche Norma María Liempi Colipi fue quien me formó en la cosmovisión mapuche en la comunidad Nag Mapu.",
+        vid_pause: "Pausar video",
+        vid_play: "Reproducir video",
+        vid_shuffle: "Otro video al azar",
+        vid_hint: "El video comienza automáticamente al pasar por esta sección (puedes activar el sonido o pausarlo cuando desees).",
         ess_kicker: "Identidad y Raíz",
         ess_title: "¿Qué es el Rewe de Hauterives?",
         ess_subtitle: "En la cultura Mapuche («Gente de la Tierra»), el Rewe es el altar sagrado tallado en un tronco escalonado: un puente vivo que une la Tierra (Mapu) y el Cosmos (Wenu Mapu).",
@@ -997,6 +1108,7 @@
       en: {
         nav_subtitle: "Mapuche Intercultural Space",
         nav_next: "Next Ritual",
+        nav_who: "Who we are",
         nav_essence: "The Rewe & Vision",
         nav_cycle: "Seasonal Cycle",
         nav_gallery: "Community & IG",
@@ -1008,12 +1120,16 @@
         pillar_2: "Knowledge transmission",
         pillar_3: "Community gatherings",
         hero_cta_primary: "Discover the next ritual",
-        hero_cta_secondary: "Contact us / Register",
+        hero_cta_secondary: "Who we are",
         next_badge: "✨ Upcoming Gathering • Next Event",
         next_title: "Winter Solstice 2026 — Mapuche Ritual",
         cd_days: "Days",
         cd_hours: "Hours",
         cd_mins: "Min",
+        poster_badge: "🗓️ Monday, December 21, 2026 • Hauterives (26390)",
+        poster_title: "Winter Solstice 2026 — Family Celebration & Mapuche Ritual",
+        poster_desc: "10:30 AM: Ceremony, shared meal, and walk in Hauterives (26390). Instruments are welcome to celebrate this passage together! Bring warm clothing + food to share.",
+        poster_contact: "Contact: Andrés 06 09 10 46 71 • Email: rewe.hauterives@gmail.com",
         next_tag: "Family & Open Celebration",
         next_day_name: "Monday",
         next_month_year: "December 2026",
@@ -1029,6 +1145,31 @@
         prog_3_desc: "Contemplative walk through the woods of Hauterives and spontaneous musical sharing.",
         next_entry: "🌿 Free donation • Open to everyone",
         next_rsvp: "Confirm attendance (WhatsApp)",
+        who_kicker: "History, Roots & Piwke",
+        who_title: "Who we are — Rewe of Hauterives",
+        who_intro: "In 2024, we inaugurated the ceremonial center (rewe): a space in nature for Connection with the Living & Living Well Together, reconnecting with ancestral ritual and sharing.",
+        who_p1: "This project grew out of our Franco-Mapuche union, our son, and many bonds along the way... The space began with Tahiel's baptism (community presentation) in 2023, followed by the visit and establishment of the space by the loko of the Nag Mapu community and companions who visited France in February 2024. Since then, all seasonal cycle shifts have been celebrated to this day, alongside gatherings connected to ancestral visions of this land and other places in the world: an intercultural space where Mapuche culture lives and open to any expression aligned with caring for Mother Earth.",
+        who_p2: "Today it is the fruit of seeds for tomorrow, nourished by each of us, by you, by bonds recreated on these lands from the Drôme des collines and beyond, linking multiple territories carrying intertwined stories and shaped by community spirit.",
+        who_cycles_title: "☀️ Throughout the year, different celebrations bring us together:",
+        who_cycle_1: "Spring equinox (March)",
+        who_cycle_2: "We tripantu (summer solstice weekend)",
+        who_cycle_3: "Autumn equinox (September)",
+        who_cycle_4: "Winter solstice (December)",
+        who_p3: "All of these gatherings share the intention of bringing people together, honoring cycles of life, and weaving bonds. It is an intercultural space where all ages are welcome, all beliefs have their place too, and the space is circular—nourished by participative, community dynamics where everyone brings who they are.",
+        who_trans_title: "We also offer transmission times to go deeper:",
+        who_trans_1: "🌀 Mapuche Cosmovision workshops: from mythology to social and spiritual organization, tracing time back to roots and origin stories whose essence can echo other traditions.",
+        who_other_title: "Other gatherings connected to the Place or Ancestral Wisdoms are possible:",
+        who_other_1: "🔥 Sharing knowledge, practices & ancestrality (Open to proposals / year-round): we wish this space to be nourished by an intercultural vision enriched by Earth wisdoms that inhabit and meet us, letting them dialogue among us. Resonate together! Everyone holds a unique bond with the world and carries seeds to share.",
+        who_welcome: "🌹 Welcome one and all!",
+        who_cta_info: "If you wish to know all upcoming events and come share, please fill in the details below ⬇️ in the contact section.",
+        who_sign: "With heart (piwke), The guardians of the rewe (ceremonial center)",
+        vid_badge: "🎥 Memory & Transmission • YouTube",
+        vid_title: "Voice & Mapuche Cosmovision",
+        vid_kimche: "Kimche Norma María Liempi Colipi was the one who trained me in the Mapuche cosmovision within the Nag Mapu community.",
+        vid_pause: "Pause video",
+        vid_play: "Play video",
+        vid_shuffle: "Another random video",
+        vid_hint: "The video starts automatically as you pass this section (you can unmute or pause at any time).",
         ess_kicker: "Identity & Roots",
         ess_title: "What is the Rewe of Hauterives?",
         ess_subtitle: "In Mapuche culture ('People of the Earth'), the Rewe is a sacred altar carved into a stepped tree trunk: a living bridge connecting Earth (Mapu) and Cosmos (Wenu Mapu).",
@@ -1093,6 +1234,7 @@
       map: {
         nav_subtitle: "Mapuche Trawünwe • Hauterives",
         nav_next: "Küpalechi Llellipun",
+        nav_who: "Iñchiñ ñi Rakizuam",
         nav_essence: "Rewe ka Rakizuam",
         nav_cycle: "Tripantu ñi Wallon",
         nav_gallery: "Trawün & IG",
@@ -1104,12 +1246,16 @@
         pillar_2: "Kimün ñi nütramkan",
         pillar_3: "Kom pu che ñi trawün",
         hero_cta_primary: "Pefinge küpalechi llellipun",
-        hero_cta_secondary: "Nütramkayaiñ / Koneltunge",
+        hero_cta_secondary: "Iñchiñ ñi Rakizuam",
         next_badge: "✨ Küpalechi Trawün • Fülkülechi kawiñ",
         next_title: "Pukem 2026 — Mapuche Llellipun",
         cd_days: "Antü",
         cd_hours: "Ora",
         cd_mins: "Min",
+        poster_badge: "🗓️ Lunes 21 Diciembre 2026 • Hauterives (26390)",
+        poster_title: "Pukem 2026 — Reñma Kawiñ & Mapuche Llellipun",
+        poster_desc: "10:30 ora mew: llellipun, mizawün ka trekan Hauterives mew (26390). Ayekawe küpalnge ñi ülkatual kom iñchiñ!",
+        poster_contact: "Nütramkawün: Andrés 06 09 10 46 71 • Correo: rewe.hauterives@gmail.com",
         next_tag: "Kom Reñma ñi Kawiñ",
         next_day_name: "Lunes",
         next_month_year: "Diciembre 2026",
@@ -1125,6 +1271,31 @@
         prog_3_desc: "Trekan Hauterives mawida mew ka ayekawe ñi ülkantun.",
         next_entry: "🌿 Kidutu kellun • Kom pu che koneltuafuy",
         next_rsvp: "Feypiafiel ñi küpayal (WhatsApp)",
+        who_kicker: "Kuyfi Nütram & Piwke",
+        who_title: "Iñchiñ — Rewe de Hauterives",
+        who_intro: "2024 tripantu mew nülakünuyiñ llellipunwe (rewe): kiñe mawida trawünwe kom mongen engu küme felen ngealu.",
+        who_p1: "Tüfachi küzaw tuwi Francia ka Wallmapu ñi nüwün mew, taiñ fotüm ka kom pu peñiwen lamngenwen engün. 2023 tripantu mew Tahiel ñi fawtisan mew llituy, ka 2024 epu küyen mew Nag Mapu loko ka kom pu küpalelu küpayngün Francia mew ñi elkünual tüfachi Rewe. Feychi antü mew kom wallon tripantu kawiñkeñmayiñ, ka kakewme kimün Ñuke Mapu ñi kuñiwtukungeal.",
+        who_p2: "Famülke mew we müngell ñi felen, kom pu che ñi newen mew tremkey Drôme mapu mew ka kake mapu mew.",
+        who_cycles_title: "☀️ Kom tripantu mew fill kawiñ trawükeyiñ:",
+        who_cycle_1: "Pewü antü (Marzo küyen)",
+        who_cycle_2: "We tripantu (Walüng solsticio)",
+        who_cycle_3: "Rimü antü (Septiembre küyen)",
+        who_cycle_4: "Pukem antü (Diciembre küyen)",
+        who_p3: "Kom tüfachi trawün mew yamnieiñ mongen ñi wallon ka nüwküleiñ. Kom rüñma, kom kimün ka kom pu che koneltuafuy.",
+        who_trans_title: "Kimeltuwün ka nütramkan müley:",
+        who_trans_1: "🌀 Mapuche Rakizuam Nütramkan: kuyfi epew ka Mapuche ñi mongen kimeltuwün.",
+        who_other_title: "Kake trawün ka kimün nütramkan müleafuy:",
+        who_other_1: "🔥 Kimün, küzaw ka kuyfi rakizuam ñi nütramkan: kom pu che niey müngell ñi wüdamal.",
+        who_welcome: "🌹 Küme küpaymün kom pu che!",
+        who_cta_info: "Küpalechi trawün kimafiel, wirintukunge nagpüle.",
+        who_sign: "Piwke mew, Rewe ñi kuñiwtukufe",
+        vid_badge: "🎥 Rakizuam & Kimeltuwün • YouTube",
+        vid_title: "Zungun & Mapuche Rakizuam",
+        vid_kimche: "Kimche Norma María Liempi Colipi kimeltuenew Mapuche rakizuam Nag Mapu trawün mew.",
+        vid_pause: "Katütufinge video",
+        vid_play: "Dullifinge video",
+        vid_shuffle: "Kake video dullinge",
+        vid_hint: "Fülkülelu eymi tüfachi püle mew, video kidu amuley (katütufinge kam allkütufinge).",
         ess_kicker: "Tuwün ka Kimün",
         ess_title: "Chem am ta Rewe de Hauterives?",
         ess_subtitle: "Mapuche kimün mew, ti Rewe fey ta yamfal mamüll puraprawe: kiñe püramyewe nüwkülelu Ñuke Mapu ka Wenu Mapu engu.",
@@ -1193,7 +1364,6 @@
       currentLang = lang;
       document.documentElement.lang = lang === 'map' ? 'arn' : lang;
 
-      // Actualizar botones activos
       document.querySelectorAll('.lang-btn').forEach(btn => {
         btn.classList.remove('bg-forest-800', 'text-sand-50', 'shadow');
         btn.classList.add('text-forest-800');
@@ -1204,7 +1374,6 @@
         activeBtn.classList.remove('text-forest-800');
       }
 
-      // Reemplazar todos los textos con atributo data-i18n
       const dict = translations[lang];
       document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.getAttribute('data-i18n');
@@ -1212,11 +1381,9 @@
           el.textContent = dict[key];
         }
       });
+      updateVideoToggleLabel();
     }
 
-    // =========================================================================
-    // 2. CUENTA REGRESIVA PARA EL PRÓXIMO EVENTO (21 DICIEMBRE 2026, 10:30)
-    // =========================================================================
     const targetEventDate = new Date("2026-12-21T10:30:00+01:00").getTime();
 
     function updateCountdown() {
@@ -1241,9 +1408,6 @@
     setInterval(updateCountdown, 30000);
     updateCountdown();
 
-    // =========================================================================
-    // 3. FORMULARIO DE CONTACTO (MAILTO DIRECTO Y WHATSAPP)
-    // =========================================================================
     function handleMailSubmit(e) {
       e.preventDefault();
       const name = document.getElementById('f-name').value.trim();
@@ -1265,9 +1429,83 @@
       window.open(waUrl, '_blank', 'noopener');
     }
 
-    // =========================================================================
-    // 4. ANIMACIONES DE APARICIÓN AL HACER SCROLL
-    // =========================================================================
+    // Video YouTube aleatorio entre emFGfvN3zBo y xtxekXmeyuE
+    const randomYouTubeIds = ["emFGfvN3zBo", "xtxekXmeyuE"];
+    let selectedVideoId = randomYouTubeIds[Math.floor(Math.random() * randomYouTubeIds.length)];
+    let isVideoPaused = true;
+    let hasTriggeredPassAutoplay = false;
+
+    function buildYouTubeEmbedUrl(videoId, autoplay) {
+      const params = new URLSearchParams({
+        autoplay: autoplay ? "1" : "0",
+        mute: autoplay ? "1" : "0",
+        rel: "0",
+        enablejsapi: "1",
+        playsinline: "1"
+      });
+      return `https://www.youtube.com/embed/${videoId}?${params.toString()}`;
+    }
+
+    function renderYouTubePlayer(autoplay) {
+      const container = document.getElementById("yt-player-container");
+      if (!container) return;
+      container.innerHTML = `<iframe id="yt-iframe" src="${buildYouTubeEmbedUrl(selectedVideoId, autoplay)}" title="Video YouTube Rewe de Hauterives" class="w-full h-full border-0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+      isVideoPaused = !autoplay;
+      updateVideoToggleLabel();
+    }
+
+    function updateVideoToggleLabel() {
+      const iconEl = document.getElementById("vid-play-icon");
+      const labelEl = document.getElementById("vid-play-label");
+      const dict = translations[currentLang] || translations.fr;
+      if (iconEl && labelEl) {
+        if (isVideoPaused) {
+          iconEl.textContent = "▶️";
+          labelEl.textContent = dict.vid_play;
+        } else {
+          iconEl.textContent = "⏸️";
+          labelEl.textContent = dict.vid_pause;
+        }
+      }
+    }
+
+    function sendYouTubeCommand(funcName) {
+      const iframe = document.getElementById("yt-iframe");
+      if (iframe && iframe.contentWindow) {
+        iframe.contentWindow.postMessage(JSON.stringify({
+          event: "command",
+          func: funcName,
+          args: []
+        }), "*");
+      }
+    }
+
+    function toggleRandomVideoPlayback() {
+      const iframe = document.getElementById("yt-iframe");
+      if (!iframe) {
+        renderYouTubePlayer(true);
+        return;
+      }
+      if (!isVideoPaused) {
+        sendYouTubeCommand("pauseVideo");
+        isVideoPaused = true;
+      } else {
+        sendYouTubeCommand("playVideo");
+        isVideoPaused = false;
+      }
+      updateVideoToggleLabel();
+    }
+
+    function loadRandomYouTubeVideo(shouldAutoplay) {
+      const candidates = randomYouTubeIds.filter(id => id !== selectedVideoId);
+      selectedVideoId = candidates.length > 0
+        ? candidates[Math.floor(Math.random() * candidates.length)]
+        : randomYouTubeIds[Math.floor(Math.random() * randomYouTubeIds.length)];
+      renderYouTubePlayer(shouldAutoplay);
+    }
+
+    renderYouTubePlayer(false);
+
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -1277,6 +1515,19 @@
     }, { threshold: 0.12 });
 
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    const videoZoneEl = document.getElementById("yt-video-zone");
+    if (videoZoneEl) {
+      const videoPassObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting && !hasTriggeredPassAutoplay) {
+            hasTriggeredPassAutoplay = true;
+            renderYouTubePlayer(true);
+          }
+        });
+      }, { threshold: 0.25 });
+      videoPassObserver.observe(videoZoneEl);
+    }
   </script>
 </body>
 </html>
